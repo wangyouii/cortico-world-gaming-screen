@@ -30,7 +30,7 @@ cd <Coopanion data dir>/extensions
 corepack pnpm add --ignore-workspace cortico-world-gaming-screen
 ```
 
-Restart Coopanion, then enable **陪玩** in the Worlds page.
+(Replace the package name with your npm package name if you rename it for publishing.) Restart Coopanion, then enable **陪玩** in the Worlds page.
 
 For local source development:
 

@@ -43,7 +43,7 @@ cd <你的 Coopanion 数据目录>\extensions
 corepack pnpm add --ignore-workspace cortico-world-gaming-screen
 ```
 
-装完后在控制台「World」页启用「陪玩」；**修改源码包或更换版本后需要重启进程**。
+装完后重启 Coopanion，在控制台「World」页启用「陪玩」；**修改源码包或更换版本后需要重启进程**（Cortico 启动时加载扩展定义）。
 
 ### 方式 B：本地源码安装（开发 / 自用）
 
@@ -54,7 +54,14 @@ npm install
 npm run check
 ```
 
-然后在 `<Coopanion 数据目录>\extensions` 中通过 `link:` 或本地路径依赖安装，并在 `package.json` 的 `dsh` / 宿主配置中启用该 World，重启 Coopanion。
+然后在 `<Coopanion 数据目录>\extensions` 目录中通过本地路径安装，再重启 Coopanion 并在控制台「World」页启用「陪玩」：
+
+```bash
+cd <你的 Coopanion 数据目录>\extensions
+corepack pnpm add --ignore-workspace link:<克隆下来的绝对路径>
+```
+
+> **与上游不共存**：本包沿用 World id `gaming`、`worlds.gaming` 配置和 `gaming_*` 工具名，方便无缝替换上游 `cortico-world-gaming-alont1`。**请不要同时安装并启用上游版**，否则会冲突。迁移时先停用/卸载上游版，再启用本包；已有的 `worlds.gaming.*` 配置、`gaming.json`、`gaming-lib.json` 会自动沿用。
 
 ## 快速配置（控制台）
 
