@@ -1,0 +1,16 @@
+cortico-world-gaming-screen
+===========================
+
+This project is a derivative work of `cortico-world-gaming-alont1` (version 0.1.23),
+originally authored by ALonT1 and licensed under the MIT License:
+
+  Copyright (c) 2026 alont1
+
+Original repository / package:
+  https://www.npmjs.com/package/cortico-world-gaming-alont1
+
+Modifications in this repository add built-in game recognition by default,
+continuous desktop / pinned-window monitoring with local dHash gating,
+automatic vision provider fallback for Coopanion, privacy guards, and tests.
+
+Licensed under the MIT License; see LICENSE for the full text.

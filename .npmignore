@@ -1,0 +1,7 @@
+tests/
+.github/
+tsconfig.json
+README.en.md
+SECURITY.md
+.gitattributes
+.npmrc

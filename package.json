@@ -1,0 +1,72 @@
+{
+  "name": "cortico-world-gaming-screen",
+  "version": "1.0.0",
+  "description": "Cortico / Coopanion 陪玩与屏幕监视 World：内置游戏识别、游戏分镜看图、低 token 全屏/窗口监视与隐私保护。",
+  "keywords": [
+    "cortico",
+    "cortico-world",
+    "coopanion",
+    "gaming",
+    "screen-monitoring",
+    "companion"
+  ],
+  "license": "MIT",
+  "author": "ALonT1 and contributors",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "os": [
+    "win32"
+  ],
+  "cortico": {
+    "kind": "world",
+    "api": 6,
+    "displayName": "陪玩",
+    "describe": "describe.json",
+    "tags": [
+      "game",
+      "internet",
+      "companion",
+      "sensitive-data",
+      "high-cost",
+      "external-setup"
+    ]
+  },
+  "files": [
+    "src",
+    "scripts/build-describe.mjs",
+    "describe.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "test": "node --import tsx --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "build:describe": "node --import tsx scripts/build-describe.mjs",
+    "check:describe": "node --import tsx scripts/build-describe.mjs --check",
+    "check": "npm run typecheck && npm run check:describe && npm test",
+    "prepack": "npm run build:describe"
+  },
+  "peerDependencies": {
+    "cortico": ">=0.2.0"
+  },
+  "peerDependenciesMeta": {
+    "cortico": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "cortico": "^0.2.22",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}
