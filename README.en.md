@@ -70,4 +70,6 @@ Tool declarations live in `src/specs.ts` (single source of truth). Run `npm run 
 
 ## Credits & License
 
-Forked from `cortico-world-gaming-alont1` v0.1.23 by **ALonT1** (MIT). Licensed under the [MIT License](LICENSE). See [NOTICE](NOTICE) and [README.md](README.md) (Chinese, full documentation).
+**Special thanks to [ALonT1](https://www.npmjs.com/package/cortico-world-gaming-alont1) for the original project and its core ideas.** The upstream `cortico-world-gaming-alont1` v0.1.23 (MIT) already established the architecture of foreground-window game detection, a game library, multi-frame storyboard vision, and event-driven companionship instead of scripted lines. This fork builds on that design by enabling built-in games by default and extending it with low-token full-screen / pinned-window monitoring, local dHash gating, automatic vision-provider fallback, privacy guards, and engineering tests. This project would not exist without the foundation and ideas shared by the original author.
+
+Licensed under the [MIT License](LICENSE). See [NOTICE](NOTICE) and [README.md](README.md) (Chinese, full documentation).

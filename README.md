@@ -157,8 +157,8 @@ npm run check            # 一键跑完上面全部检查
 
 ## 致谢与许可
 
-- 原项目：[cortico-world-gaming-alont1](https://www.npmjs.com/package/cortico-world-gaming-alont1) v0.1.23，作者 **ALonT1**，MIT License。
-- 本项目在其基础上增加了默认内置游戏库、低 Token 全屏/窗口持续监视、自动视觉服务商回落、隐私保护和测试工程化。
+- **特别感谢 [ALonT1](https://www.npmjs.com/package/cortico-world-gaming-alont1) 提供的原项目与核心思路。**
+  上游 [cortico-world-gaming-alont1](https://www.npmjs.com/package/cortico-world-gaming-alont1) v0.1.23（MIT License）已经把「前台窗口识别 + 游戏库 + 多帧分镜看画面 + 以客观事件而不是预设台词驱动角色」这套架构跑通了；本项目将其默认启用内置游戏库，并沿着这份设计继续扩展出低 Token 全屏/窗口持续监视、本地 dHash 变化门控、自动视觉服务商回落、隐私保护和测试工程化。没有原作者打下的基础和思路，就没有这个分支。
 - 基于 [MIT License](LICENSE) 开源，保留原版权声明（见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)）。
 
 > 本项目为社区第三方扩展，与游戏官方、Cortico 或 Coopanion 官方无隶属关系。请在遵守游戏用户协议与当地法律的前提下使用屏幕观察功能。

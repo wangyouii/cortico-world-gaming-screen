@@ -13,4 +13,9 @@ Modifications in this repository add built-in game recognition by default,
 continuous desktop / pinned-window monitoring with local dHash gating,
 automatic vision provider fallback for Coopanion, privacy guards, and tests.
 
+This fork is deeply grateful to ALonT1 for the original project and its core
+ideas: foreground-window game recognition, an extensible game library,
+multi-frame storyboard vision, and event-driven companionship that leaves
+the persona free to decide what to say.
+
 Licensed under the MIT License; see LICENSE for the full text.

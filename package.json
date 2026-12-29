@@ -1,7 +1,7 @@
 {
   "name": "cortico-world-gaming-screen",
   "version": "1.0.0",
-  "description": "Cortico / Coopanion 陪玩与屏幕监视 World：内置游戏识别、游戏分镜看图、低 token 全屏/窗口监视与隐私保护。",
+  "description": "基于 ALonT1 的 cortico-world-gaming-alont1 的增强分支：内置游戏识别、游戏分镜看图、低 token 全屏/窗口监视与隐私保护。",
   "keywords": [
     "cortico",
     "cortico-world",
