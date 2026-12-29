@@ -2,7 +2,7 @@
 
 > Cortico / Coopanion 的「陪玩 + 屏幕监视」World：知道主人在玩什么、玩多久，在值得说一句的时候递一句话过去；不玩游戏时也能安静地观察整个屏幕或指定窗口，而且**本地先判断画面有没有变，省掉大部分视觉模型调用**。
 
-[![CI](https://github.com/OWNER/cortico-world-gaming-screen/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/cortico-world-gaming-screen/actions/workflows/ci.yml)
+[![CI](https://github.com/wangyouii/cortico-world-gaming-screen/actions/workflows/ci.yml/badge.svg)](https://github.com/wangyouii/cortico-world-gaming-screen/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![Platform](https://img.shields.io/badge/platform-Windows-blue)
 
@@ -48,7 +48,7 @@ corepack pnpm add --ignore-workspace cortico-world-gaming-screen
 ### 方式 B：本地源码安装（开发 / 自用）
 
 ```bash
-git clone https://github.com/OWNER/cortico-world-gaming-screen.git
+git clone https://github.com/wangyouii/cortico-world-gaming-screen.git
 cd cortico-world-gaming-screen
 npm install
 npm run check

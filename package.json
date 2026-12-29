@@ -11,7 +11,15 @@
     "companion"
   ],
   "license": "MIT",
-  "author": "ALonT1 and contributors",
+  "author": "wangyouii (fork maintainer); ALonT1 (original author)",
+  "homepage": "https://github.com/wangyouii/cortico-world-gaming-screen#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wangyouii/cortico-world-gaming-screen.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wangyouii/cortico-world-gaming-screen/issues"
+  },
   "type": "module",
   "main": "./src/index.ts",
   "exports": {

@@ -35,7 +35,7 @@ corepack pnpm add --ignore-workspace cortico-world-gaming-screen
 For local source development:
 
 ```bash
-git clone https://github.com/OWNER/cortico-world-gaming-screen.git
+git clone https://github.com/wangyouii/cortico-world-gaming-screen.git
 cd cortico-world-gaming-screen
 npm install
 npm run check
